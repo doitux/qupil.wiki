@@ -50,12 +50,11 @@ As an example, to build both 32-bit & 64-bit static packages, edit file `setting
 * To write in `/opt` you'll usually need a root account or use `sudo` command. 
 * `sudo` does not preserve environment variables. So, if you are behind an http proxy above commands will not work. You might either force sudo to preserve environment variables (such as `http_proxy`), using `sudo -E make [...]`, or just set variable within sudo command: `sudo http_proxy=$http_proxy make [...]`. 
 
-## Get code
 ## Get code 
 
-    $ git clone https://github.com/doitux.git
+    $ git clone https://github.com/doitux/qupil.git
     $ cd qupil
-    $ git checkout stable ## don't miss to switch to stable version
+    $ git checkout master
 
 ## Compilation 
 First add compiler into PATH variable. Paths might be different depending on your local system. Make sure that both protoc and qmake commands (from MXE) are within path. 
